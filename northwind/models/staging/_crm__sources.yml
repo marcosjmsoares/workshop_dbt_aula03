@@ -1,0 +1,9 @@
+version: 2  # Versão do esquema de metadados
+
+sources:
+  - name: northwinddb
+    database: postgres
+    schema: public
+    tables:
+      - name: customers_new
+      - name: orders_new

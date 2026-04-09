@@ -1,0 +1,49 @@
+[0m09:47:27.444773 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000262AC54F050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000262B08CBAD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000262B061FCB0>]}
+
+
+============================== 09:47:27.525847 | 3e2fab88-bd37-4dd1-9eaf-2079a4832bf2 ==============================
+[0m09:47:27.525847 [info ] [MainThread]: Running with dbt=1.11.7
+[0m09:47:27.528848 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\marcosjm\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:14:32.897694 [debug] [MainThread]: Starter project path: C:\Estudos\Python\workshop_dbt_coree\aula02_dbt\.venv\Lib\site-packages\dbt\include\starter_project
+[0m11:14:32.961139 [info ] [MainThread]: 
+Your new dbt project "northwind" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:14:32.967138 [info ] [MainThread]: Setting up your profile.
+[0m12:12:25.576886 [info ] [MainThread]: Profile northwind written to C:\Users\marcosjm\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m12:12:25.598085 [debug] [MainThread]: Command `dbt init` succeeded at 12:12:25.594028 after 8698.11 seconds
+[0m12:12:25.610659 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000262ADF79610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000262B0BC3E00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000262AEC0D8E0>]}
+[0m12:12:25.616523 [debug] [MainThread]: Flushing usage events
+[0m12:12:26.924049 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:40:53.673698 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B8A049AC60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B89CDB4350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B89F2691F0>]}
+
+
+============================== 20:40:53.706194 | a1057126-e84e-48e1-94e0-682e544bb501 ==============================
+[0m20:40:53.706194 [info ] [MainThread]: Running with dbt=1.11.7
+[0m20:40:53.710197 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\marcosjm\\.dbt', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m20:40:53.967683 [info ] [MainThread]: dbt version: 1.11.7
+[0m20:40:53.969302 [info ] [MainThread]: python version: 3.12.1
+[0m20:40:53.971527 [info ] [MainThread]: python path: C:\Estudos\Python\workshop_dbt_coree\aula02_dbt\.venv\Scripts\python.exe
+[0m20:40:53.973144 [info ] [MainThread]: os info: Windows-10-10.0.19044-SP0
+[0m20:40:54.420818 [info ] [MainThread]: Using profiles dir at C:\Users\marcosjm\.dbt
+[0m20:40:54.424575 [info ] [MainThread]: Using profiles.yml file at C:\Users\marcosjm\.dbt\profiles.yml
+[0m20:40:54.425570 [info ] [MainThread]: Using dbt_project.yml file at C:\Estudos\Python\workshop_dbt_coree\aula02_dbt\dbt_project.yml
+[0m20:40:54.427568 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m20:40:54.432572 [debug] [MainThread]: Command `dbt debug` failed at 20:40:54.431570 after 1.03 seconds
+[0m20:40:54.434572 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B8A08914F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B8A1BCE960>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B8A1B7A150>]}
+[0m20:40:54.444586 [debug] [MainThread]: Flushing usage events
+[0m20:40:55.539514 [debug] [MainThread]: An error was encountered while trying to flush usage events
